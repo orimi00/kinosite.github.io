@@ -1,0 +1,86 @@
+.film{
+    padding: 100px 0;
+    color: var(--main-color);
+}
+
+.film__title{
+    font-weight: 600;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.film__wrapper{
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.film__img{
+    background-color: gray;
+    width: 500px;
+    border-radius: 10px;
+}
+
+.film__info{
+    max-width: 660px;
+}
+
+.film__desc{
+    font-weight: 400;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.film__ganres{
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+
+.film__data{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    align-items: center;
+}
+
+.film__data-title{
+    font-weight: 400;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.film__data-number{
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.film__rating{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 80px;
+}
+
+.film__actors-title{
+    font-weight: 400;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.film__actors-list{
+    list-style-image: url("../img/marker.png");
+    list-style-position: inside;
+}
+
+.film__actors-item{
+    font-weight: 400;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.similar__cards{
+    margin-bottom: 100px;
+}

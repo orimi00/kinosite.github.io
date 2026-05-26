@@ -1,0 +1,10 @@
+{
+  "name": "КиноСайт",
+  "short_name": "КиноСайт",
+  "theme_color": "#0a84c2",
+  "background_color": "#033b57",
+  "display": "browser",
+  "orientation": "landscape",
+  "scope": "/",
+  "start_url": "/"
+}
